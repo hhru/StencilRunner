@@ -1,0 +1,20 @@
+class {{ className }} {
+
+    {% for parameter in parameters  %}
+    let {{ parameter.name }}: {{ parameter.type }}
+    {% endfor %}
+
+    init(
+        {% for parameter in parameters  %}
+        {% if forloop.last %}
+        {{ parameter.name }}: {{ parameter.type }}
+        {% else %}
+        {{ parameter.name }}: {{ parameter.type }},
+        {% endif %}
+        {% endfor %}
+    ) {
+        {% for parameter in parameters  %}
+        self.{{ parameter.name }} = {{ parameter.name }}
+        {% endfor %}
+    }
+}

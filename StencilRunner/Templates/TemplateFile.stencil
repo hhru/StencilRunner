@@ -1,0 +1,21 @@
+{% include "TemplateHeader.stencil" %}
+{% import 'TemplateHeader.stencil' %}
+
+class {{ className }} {
+
+    {% call parameterWithType parameters %}
+
+    init(
+        {% for parameter in parameters  %}
+        {% if forloop.last %}
+        {{ parameter.name }}: {{ parameter.type }}
+        {% else %}
+        {{ parameter.name }}: {{ parameter.type }},
+        {% endif %}
+        {% endfor %}
+    ) {
+        {% for parameter in parameters  %}
+        self.{{ parameter.name }} = {{ parameter.name }}
+        {% endfor %}
+    }
+}

@@ -1,0 +1,19 @@
+{
+	"className": "MyGeneratedClass",
+	"parameters": [
+		{
+			"name": "firstName",
+			"type": "String"
+		},
+		{
+			"name": "lastName",
+			"type": "String"
+
+		},
+		{
+			"name": "age",
+			"type": "Int"
+		}
+	]
+
+}

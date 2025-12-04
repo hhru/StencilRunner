@@ -1,0 +1,8 @@
+//
+// This file was created using StencilRunner
+//
+{% macro parameterWithType parameters %}
+{% for parameter in parameters  %}
+    let {{ parameter.name }}: {{ parameter.type }}
+{% endfor %}
+{% endmacro %}
